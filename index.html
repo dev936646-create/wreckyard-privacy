@@ -40,6 +40,9 @@ another phone. Daily reminders, if you allow them, are made on your phone and se
 <tr><td>Video ads you choose to watch for a reward</td><td>Google AdMob and its advertising partners</td>
 <td>Your device's advertising ID, IP address (which shows roughly where you are), which ads were shown and tapped, and technical
 information about the device and the app's performance. Used to show and measure ads and to prevent fraud.</td></tr>
+<tr><td>Looking up whether we have ads switched on or off, when the game starts and when you come back to it</td><td>Google (Firebase Remote Config)</td>
+<td>A random ID for this installation, the game and Android versions, your IP address, and the country, language and time zone set
+on the device. If usage statistics are on, also the facts about your game that they include, such as your driver level.</td></tr>
 <tr><td>Usage statistics, so we can see what is too hard, unused or broken</td><td>Google Analytics for Firebase</td>
 <td>What happens in the game (races started and finished, menus opened, items chosen, ads and purchases offered), the device model,
 system and game version, a random ID for this installation, the advertising ID, and a rough location worked out from the IP
@@ -74,7 +77,8 @@ We don't keep any of this after the race.</td></tr>
 
 <h2>How long it is kept, and how to delete it</h2>
 <p>Uninstalling the game removes everything it saved on your device (a copy in your Google backup can be deleted in your Google
-account). Usage statistics linked to an installation are deleted automatically after no more than 14 months. Google keeps ad and
+account). Usage statistics linked to an installation are deleted automatically after no more than 14 months. Google keeps the
+random installation ID until we ask for it to be deleted, and then removes it within 180 days. Google keeps ad and
 purchase records under its own policy. To ask us to delete data, or to ask what we hold, write to
 <a href="mailto:paperlampstudios@gmail.com">paperlampstudios@gmail.com</a>. The statistics carry no name, so we may need your help to find yours.</p>
 <p>Depending on where you live, you may have legal rights to see, correct, delete or object to the use of your data, and to
